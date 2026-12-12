@@ -11,13 +11,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 700,
-    "timeDay": 509,
-    "timeWeek": 660,
-    "timeMonth": 629,
+    "timeDay": 608,
+    "timeWeek": 650,
+    "timeMonth": 630,
     "timeYear": 680,
-    "dailyMinutesDown": {
-      "2025-12-12": 17
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "DSW Researchers instance",
@@ -30,13 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 942,
-    "timeDay": 512,
-    "timeWeek": 609,
-    "timeMonth": 585,
+    "time": 941,
+    "timeDay": 663,
+    "timeWeek": 625,
+    "timeMonth": 589,
     "timeYear": 987,
-    "dailyMinutesDown": {
-      "2025-12-12": 17
-    }
+    "dailyMinutesDown": {}
   }
 ]
